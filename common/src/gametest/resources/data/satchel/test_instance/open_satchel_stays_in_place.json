@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "environment": "minecraft:default",
+  "function": "satchel:open_satchel_stays_in_place",
+  "max_ticks": 200,
+  "structure": "minecraft:empty"
+}

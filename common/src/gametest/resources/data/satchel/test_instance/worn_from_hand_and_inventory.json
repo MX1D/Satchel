@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "environment": "minecraft:default",
+  "function": "satchel:worn_from_hand_and_inventory",
+  "max_ticks": 200,
+  "structure": "minecraft:empty"
+}

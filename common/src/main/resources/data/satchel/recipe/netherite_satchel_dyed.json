@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_dye",
+  "group": "dyed_satchel",
+  "target": "satchel:netherite_satchel",
+  "dye": "#minecraft:dyes",
+  "result": {
+    "id": "satchel:netherite_satchel"
+  }
+}

@@ -1,0 +1,9 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+out/
+run/
+logs/
+*.iml
+*.zip

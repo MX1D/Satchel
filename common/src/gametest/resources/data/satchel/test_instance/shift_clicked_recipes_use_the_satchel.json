@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "environment": "minecraft:default",
+  "function": "satchel:shift_clicked_recipes_use_the_satchel",
+  "max_ticks": 200,
+  "structure": "minecraft:empty"
+}

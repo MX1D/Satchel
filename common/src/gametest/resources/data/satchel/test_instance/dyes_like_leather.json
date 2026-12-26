@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "environment": "minecraft:default",
+  "function": "satchel:dyes_like_leather",
+  "max_ticks": 200,
+  "structure": "minecraft:empty"
+}

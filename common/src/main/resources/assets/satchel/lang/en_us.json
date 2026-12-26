@@ -1,0 +1,18 @@
+{
+  "item.satchel.satchel": "Satchel",
+  "item.satchel.copper_satchel": "Copper Satchel",
+  "item.satchel.iron_satchel": "Iron Satchel",
+  "item.satchel.diamond_satchel": "Diamond Satchel",
+  "item.satchel.netherite_satchel": "Netherite Satchel",
+  "item.satchel.slots": "%s of %s slots used",
+  "item.satchel.auto_pickup": "Auto-pickup is on",
+  "gui.satchel.search": "Search",
+  "gui.satchel.sort": "Sort",
+  "gui.satchel.deposit": "Move in everything that is already in here",
+  "gui.satchel.pickup": "Pickup",
+  "gui.satchel.pickup_on": "Auto-pickup: on",
+  "gui.satchel.pickup_off": "Auto-pickup: off",
+  "gui.satchel.pickup_disabled": "Auto-pickup is disabled on this server",
+  "gui.satchel.filter": "Click with an item to only pick up that. Picks up everything when empty",
+  "key.satchel.open": "Open worn satchel"
+}

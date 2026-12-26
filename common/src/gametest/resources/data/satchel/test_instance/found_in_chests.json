@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "environment": "minecraft:default",
+  "function": "satchel:found_in_chests",
+  "max_ticks": 200,
+  "structure": "minecraft:empty"
+}

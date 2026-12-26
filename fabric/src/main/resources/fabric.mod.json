@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "satchel",
+  "version": "${mod_version}",
+  "name": "Satchel",
+  "description": "Upgradeable satchels you wear on your back, with dyeing, sorting and auto-pickup",
+  "authors": ["MX1D"],
+  "contact": {
+    "homepage": "https://mx1d.net"
+  },
+  "license": "MIT",
+  "icon": "assets/satchel/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      {
+        "adapter": "kotlin",
+        "value": "net.mx1d.satchel.fabric.SatchelFabric"
+      }
+    ],
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "net.mx1d.satchel.fabric.SatchelFabricClient"
+      }
+    ]
+  },
+  "mixins": [
+    "satchel.mixins.json",
+    "satchel.fabric.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${fabric_loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*",
+    "fabric-language-kotlin": ">=${fabric_kotlin_version}"
+  }
+}

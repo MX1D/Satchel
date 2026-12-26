@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": "#c:strings",
+    "L": "#c:leathers",
+    "C": "#c:chests/wooden"
+  },
+  "pattern": [
+    "SLS",
+    "LCL",
+    "LLL"
+  ],
+  "result": {
+    "id": "satchel:satchel"
+  }
+}

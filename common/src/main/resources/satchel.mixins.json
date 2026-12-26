@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.mx1d.satchel.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "InventoryMenuMixin",
+    "InventoryMixin",
+    "ItemEntityMixin",
+    "PlayerMixin",
+    "ServerGamePacketListenerImplMixin",
+    "ServerPlayerMixin"
+  ],
+  "client": [
+    "client.AbstractContainerScreenMixin",
+    "client.AvatarRenderStateMixin",
+    "client.AvatarRendererMixin",
+    "client.CreativeModeInventoryScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

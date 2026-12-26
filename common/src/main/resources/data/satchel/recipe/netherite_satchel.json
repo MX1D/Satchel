@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:netherite_upgrade_smithing_template",
+  "base": "satchel:diamond_satchel",
+  "addition": "#c:ingots/netherite",
+  "result": {
+    "id": "satchel:netherite_satchel"
+  }
+}
